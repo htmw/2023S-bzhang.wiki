@@ -7,4 +7,26 @@
 
 
 # Team Members
-![](https://github.com/htmw/2023S-bzhang/blob/main/a425ab0afd02fa42a6d65564f8bf1df.jpg?raw=true)
+|<img src=https://github.com/htmw/2023S-bzhang/blob/main/a425ab0afd02fa42a6d65564f8bf1df.jpg width=320 height=300 />|
+| :-: |
+|[Boyi Zhang](https://github.com/zhangboyi115)  (bz21819p@pace.edu) 
+
+# Project Design
+
+***
+
+# Languages and Tools
+
+***
+
+# *Cleanhome* Final Artifacts
+##  Final MVP Demo
+
+
+
+
+
+
+
+
+
