@@ -68,9 +68,9 @@
 
 # Additional Project Artifacts
 ## Prodect Personas
-[Persona 1](https://github.com/htmw/2023S-bzhang/wiki) |
-[Persona 2](https://github.com/htmw/2023S-bzhang/wiki) |
-[Persona 3](https://github.com/htmw/2023S-bzhang/wiki)
+[Persona 1](https://github.com/htmw/2023S-bzhang/blob/3848510fdf9cfb71d920fe48905e0ca25bbf7729/document/Persona%20Stories/Person%201.pdf) |
+[Persona 2](https://github.com/htmw/2023S-bzhang/blob/3848510fdf9cfb71d920fe48905e0ca25bbf7729/document/Persona%20Stories/Person%202.pdf) |
+[Persona 3](https://github.com/htmw/2023S-bzhang/blob/3848510fdf9cfb71d920fe48905e0ca25bbf7729/document/Persona%20Stories/Person%203.pdf)
 
 ## User Stories
 [View User Stories Spreadsheet as PDF](https://github.com/htmw/2023S-bzhang/wiki) |
