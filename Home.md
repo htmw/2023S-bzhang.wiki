@@ -17,12 +17,64 @@
 ***
 
 # Languages and Tools
+<img src=https://raw.githubusercontent.com/htmw/2023S-bzhang/5107762d8581b03dad43057361399d1ff8aebfaf/devicon-master/devicon-master/icons/javascript/javascript-plain.svg width=150 height=150 />
+<img src=https://raw.githubusercontent.com/htmw/2023S-bzhang/5107762d8581b03dad43057361399d1ff8aebfaf/devicon-master/devicon-master/icons/java/java-original-wordmark.svg width=150 height=150 />
+<img src=https://raw.githubusercontent.com/htmw/2023S-bzhang/5107762d8581b03dad43057361399d1ff8aebfaf/devicon-master/devicon-master/icons/css3/css3-original-wordmark.svg width=150 height=150 />
+<img src=https://raw.githubusercontent.com/htmw/2023S-bzhang/5107762d8581b03dad43057361399d1ff8aebfaf/devicon-master/devicon-master/icons/html5/html5-original-wordmark.svg width=150 height=150 />
+<img src=https://raw.githubusercontent.com/htmw/2023S-bzhang/5107762d8581b03dad43057361399d1ff8aebfaf/devicon-master/devicon-master/icons/vuejs/vuejs-original-wordmark.svg width=150 height=150 />
+<img src=https://raw.githubusercontent.com/htmw/2023S-bzhang/5107762d8581b03dad43057361399d1ff8aebfaf/devicon-master/devicon-master/icons/vscode/vscode-original-wordmark.svg width=150 height=150 />
+<img src=https://raw.githubusercontent.com/htmw/2023S-bzhang/5107762d8581b03dad43057361399d1ff8aebfaf/devicon-master/devicon-master/icons/python/python-original-wordmark.svg width=150 height=150 />
+<img src=https://raw.githubusercontent.com/htmw/2023S-bzhang/5107762d8581b03dad43057361399d1ff8aebfaf/devicon-master/devicon-master/icons/github/github-original-wordmark.svg width=150 height=150 />
+<img src=https://raw.githubusercontent.com/htmw/2023S-bzhang/5107762d8581b03dad43057361399d1ff8aebfaf/devicon-master/devicon-master/icons/googlecloud/googlecloud-original-wordmark.svg width=150 height=150 />
+<img src=https://raw.githubusercontent.com/htmw/2023S-bzhang/5107762d8581b03dad43057361399d1ff8aebfaf/devicon-master/devicon-master/icons/mysql/mysql-original-wordmark.svg width=150 height=150 />
+<img src=https://raw.githubusercontent.com/htmw/2023S-bzhang/5107762d8581b03dad43057361399d1ff8aebfaf/devicon-master/devicon-master/icons/jupyter/jupyter-original-wordmark.svg width=150 height=150 />
+<img src=https://desktop.github.com/images/desktop-icon.svg width=150 height=150 />
+<img src=https://www.sublimetext.com/images/logo.svg width=150 height=150 />
+
 
 ***
 
 # *Cleanhome* Final Artifacts
 ##  Final MVP Demo
+[Watch MVP Demo Video](https://github.com/htmw/2023S-bzhang/wiki) | [Download MVP Demo Video](https://github.com/htmw/2023S-bzhang/wiki)
+## Application Manuals
+### Installation Manuals
+[View Installation Manual as PDF](https://github.com/htmw/2023S-bzhang/wiki) | [Download Installation Manual as Word Document](https://github.com/htmw/2023S-bzhang/wiki)
+### API Documentation
+[View API Documentation as PDF](https://github.com/htmw/2023S-bzhang/wiki) | [Download API Documentation as Word Document](https://github.com/htmw/2023S-bzhang/wiki)
+### Cleanhome Technical Paper
+[View Technical Paper as PDF](https://github.com/htmw/2023S-bzhang/wiki) | [Download Technical Paper as Word Document](https://github.com/htmw/2023S-bzhang/wiki)
 
+# CS691 - Spring 2023 Deliverables
+## Presentations(Sprint Reviews)
+### Sprint 1
+1a) [Watch deliverable 1 presentation Video](https://github.com/htmw/2023S-bzhang/wiki) | [Download Deliverable 1 Presentation Video](https://github.com/htmw/2023S-bzhang/wiki)
+
+1b)[deliverable 1 Presentation Slide as PowerPoint](https://github.com/htmw/2023S-bzhang/wiki) | [Deliverable 1 Presentation Slide as PDF](https://github.com/htmw/2023S-bzhang/wiki)
+
+1c)[Watch MVP Demo](https://github.com/htmw/2023S-bzhang/wiki)
+
+## Sprint Burndown Charts and Completed Tasks
+[Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/2023S-bzhang/wiki)
+
+## Team working agreement
+[Team working agreement as Word Document](https://github.com/htmw/2023S-bzhang/wiki) | [Team working agreement as PDF](https://github.com/htmw/2023S-bzhang/wiki)
+
+## Architecture Diagram
+[Conceptual Diagram](https://github.com/htmw/2023S-bzhang/wiki) |
+[Sequence Diagram](https://github.com/htmw/2023S-bzhang/wiki) |
+[Class Diagram(UML Diagram)](https://github.com/htmw/2023S-bzhang/wiki) |
+[Use Case Diagram](https://github.com/htmw/2023S-bzhang/wiki)
+
+# Additional Project Artifacts
+## Prodect Personas
+[Persona 1](https://github.com/htmw/2023S-bzhang/wiki)
+[Persona 2](https://github.com/htmw/2023S-bzhang/wiki)
+[Persona 3](https://github.com/htmw/2023S-bzhang/wiki)
+
+## User Stories
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/2023S-bzhang/wiki)
+[View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2023S-bzhang/wiki)
 
 
 
