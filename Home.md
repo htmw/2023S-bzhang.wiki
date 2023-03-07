@@ -57,8 +57,6 @@
 ## Sprint Burndown Charts and Completed Tasks
 [Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/2023S-bzhang/wiki)
 
-## Team working agreement
-[Team working agreement as Word Document](https://github.com/htmw/2023S-bzhang/wiki) | [Team working agreement as PDF](https://github.com/htmw/2023S-bzhang/wiki)
 
 ## Architecture Diagram
 [Conceptual Diagram](https://github.com/htmw/2023S-bzhang/wiki) |
