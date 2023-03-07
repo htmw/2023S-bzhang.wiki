@@ -27,10 +27,10 @@
 <img src=https://raw.githubusercontent.com/htmw/2023S-bzhang/5107762d8581b03dad43057361399d1ff8aebfaf/devicon-master/devicon-master/icons/github/github-original-wordmark.svg width=150 height=150 />
 <img src=https://raw.githubusercontent.com/htmw/2023S-bzhang/5107762d8581b03dad43057361399d1ff8aebfaf/devicon-master/devicon-master/icons/googlecloud/googlecloud-original-wordmark.svg width=150 height=150 />
 <img src=https://raw.githubusercontent.com/htmw/2023S-bzhang/5107762d8581b03dad43057361399d1ff8aebfaf/devicon-master/devicon-master/icons/mysql/mysql-original-wordmark.svg width=150 height=150 />
-
 <img src=https://desktop.github.com/images/desktop-icon.svg width=150 height=150 />
 <img src=https://www.sublimetext.com/images/logo.svg width=150 height=150 />
-
+<img src=https://www.navicat.com/images/00_navicat_logo_white.png width=150 height=150 />
+<img src=https://github.com/htmw/2023S-bzhang/blob/499cb3b856b21948b2d46407208ebd8a6b450f14/document/icon/logo.png width=150 height=150 />
 
 
 ***
