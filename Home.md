@@ -60,7 +60,7 @@
 
 
 ## Architecture Diagram
-[Conceptual Diagram](https://github.com/htmw/2023S-bzhang/wiki) |
+[Conceptual Diagram](https://github.com/htmw/2023S-bzhang/blob/204281ed637d88044937c6208a77fe4281977c25/document/Conceptual%20Diagram.png) |
 [Sequence Diagram](https://github.com/htmw/2023S-bzhang/wiki) |
 [Class Diagram(UML Diagram)](https://github.com/htmw/2023S-bzhang/wiki) |
 [Use Case Diagram](https://github.com/htmw/2023S-bzhang/wiki)
