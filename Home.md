@@ -63,7 +63,7 @@
 ## Architecture Diagram
 [Conceptual Diagram](https://github.com/htmw/2023S-bzhang/blob/204281ed637d88044937c6208a77fe4281977c25/document/Conceptual%20Diagram.png) |
 [Sequence Diagram](https://github.com/htmw/2023S-bzhang/blob/1de4fca4c74956870287d95af692bfed476e396e/document/Sequence%20diagram.png) |
-[Class Diagram(UML Diagram)](https://github.com/htmw/2023S-bzhang/wiki) |
+[Class Diagram(UML Diagram)](https://github.com/htmw/2023S-bzhang/blob/b9b208a957efffbd43ce3587069fe7cd421f0877/document/UML%20diagram.png) |
 [Use Case Diagram](https://github.com/htmw/2023S-bzhang/wiki)
 
 # Additional Project Artifacts
