@@ -73,12 +73,12 @@
 [Persona 3](https://github.com/htmw/2023S-bzhang/blob/3848510fdf9cfb71d920fe48905e0ca25bbf7729/document/Persona%20Stories/Person%203.pdf)
 
 ## User Stories
-[View User Stories Spreadsheet as PDF](https://github.com/htmw/2023S-bzhang/wiki) |
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/2023S-bzhang/blob/aac2c069c996130fbb182cae3a957d7876fe54d6/document/User%20stories/user%20requirment.pdf) |
 [View User Stories Spreadsheet as Excel Workbook](https://github.com/htmw/2023S-bzhang/wiki)
 
 ## Accecptance Crieria
 [View Accecptance Crieria Spreadsheet as PDF](https://github.com/htmw/2023S-bzhang/wiki) |
-[View Accecptance Crieria Spreadsheet as Excel Workbook](https://github.com/htmw/2023S-bzhang/wiki)
+[View Accecptance Crieria Spreadsheet as Excel Workbook](https://github.com/htmw/2023S-bzhang/blob/aac2c069c996130fbb182cae3a957d7876fe54d6/document/User%20stories/user%20requirment.xlsx)
 
 ## Application Test Cases
 [View Test Cases Spreadsheet as PDF](https://github.com/htmw/2023S-bzhang/wiki) |
