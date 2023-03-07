@@ -30,8 +30,7 @@
 <img src=https://raw.githubusercontent.com/htmw/2023S-bzhang/5107762d8581b03dad43057361399d1ff8aebfaf/devicon-master/devicon-master/icons/jupyter/jupyter-original-wordmark.svg width=150 height=150 />
 <img src=https://desktop.github.com/images/desktop-icon.svg width=150 height=150 />
 <img src=https://www.sublimetext.com/images/logo.svg width=150 height=150 />
-<img src=https://raw.githubusercontent.com/htmw/2023S-bzhang/aac2c069c996130fbb182cae3a957d7876fe54d6/devicon-master/devicon-master/icons/androidstudio/androidstudio-original-wordmark.svg
- width=150 height=150 />
+
 
 
 ***
