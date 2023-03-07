@@ -27,7 +27,7 @@
 <img src=https://raw.githubusercontent.com/htmw/2023S-bzhang/5107762d8581b03dad43057361399d1ff8aebfaf/devicon-master/devicon-master/icons/github/github-original-wordmark.svg width=150 height=150 />
 <img src=https://raw.githubusercontent.com/htmw/2023S-bzhang/5107762d8581b03dad43057361399d1ff8aebfaf/devicon-master/devicon-master/icons/googlecloud/googlecloud-original-wordmark.svg width=150 height=150 />
 <img src=https://raw.githubusercontent.com/htmw/2023S-bzhang/5107762d8581b03dad43057361399d1ff8aebfaf/devicon-master/devicon-master/icons/mysql/mysql-original-wordmark.svg width=150 height=150 />
-<img src=https://raw.githubusercontent.com/htmw/2023S-bzhang/5107762d8581b03dad43057361399d1ff8aebfaf/devicon-master/devicon-master/icons/jupyter/jupyter-original-wordmark.svg width=150 height=150 />
+
 <img src=https://desktop.github.com/images/desktop-icon.svg width=150 height=150 />
 <img src=https://www.sublimetext.com/images/logo.svg width=150 height=150 />
 
