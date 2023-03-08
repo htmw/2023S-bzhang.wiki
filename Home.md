@@ -30,7 +30,6 @@
 <img src=https://desktop.github.com/images/desktop-icon.svg width=150 height=150 />
 <img src=https://www.sublimetext.com/images/logo.svg width=150 height=150 />
 <img src=https://www.navicat.com/images/00_navicat_logo_white.png width=150 height=150 />
-<img src=https://github.com/htmw/2023S-bzhang/blob/499cb3b856b21948b2d46407208ebd8a6b450f14/document/icon/logo.png width=150 height=150 />
 <img src=https://cdn-cashy-static-assets.lucidchart.com/lucid/logos/lucid.svg width=150 height=150 />
 
 
