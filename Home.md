@@ -56,8 +56,8 @@
 
 1c)[Watch MVP Demo](https://github.com/htmw/2023S-bzhang/wiki)
 
-## Sprint Burndown Charts and Completed Tasks
-[Sprint 1 Burndown Chart and Completed Tasks](https://github.com/htmw/2023S-bzhang/blob/f831b685b25d1bc1cac86f6e379257b745114845/document/Sprint%20Burndown%20Charts.pdf)
+## Sprint 1 Burndown Charts
+[Sprint 1 Burndown Chart](https://github.com/htmw/2023S-bzhang/blob/f831b685b25d1bc1cac86f6e379257b745114845/document/Sprint%20Burndown%20Charts.pdf)
 
 
 ## Architecture Diagram
