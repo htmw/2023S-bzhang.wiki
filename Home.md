@@ -17,19 +17,26 @@
 ***
 
 # Languages and Tools
+## client
 <img src=https://raw.githubusercontent.com/htmw/2023S-bzhang/5107762d8581b03dad43057361399d1ff8aebfaf/devicon-master/devicon-master/icons/javascript/javascript-plain.svg width=150 height=150 />
-<img src=https://raw.githubusercontent.com/htmw/2023S-bzhang/5107762d8581b03dad43057361399d1ff8aebfaf/devicon-master/devicon-master/icons/java/java-original-wordmark.svg width=150 height=150 />
 <img src=https://raw.githubusercontent.com/htmw/2023S-bzhang/5107762d8581b03dad43057361399d1ff8aebfaf/devicon-master/devicon-master/icons/css3/css3-original-wordmark.svg width=150 height=150 />
 <img src=https://raw.githubusercontent.com/htmw/2023S-bzhang/5107762d8581b03dad43057361399d1ff8aebfaf/devicon-master/devicon-master/icons/html5/html5-original-wordmark.svg width=150 height=150 />
 <img src=https://raw.githubusercontent.com/htmw/2023S-bzhang/5107762d8581b03dad43057361399d1ff8aebfaf/devicon-master/devicon-master/icons/vuejs/vuejs-original-wordmark.svg width=150 height=150 />
-<img src=https://raw.githubusercontent.com/htmw/2023S-bzhang/5107762d8581b03dad43057361399d1ff8aebfaf/devicon-master/devicon-master/icons/vscode/vscode-original-wordmark.svg width=150 height=150 />
+
+## Server
+
+<img src=https://raw.githubusercontent.com/htmw/2023S-bzhang/5107762d8581b03dad43057361399d1ff8aebfaf/devicon-master/devicon-master/icons/java/java-original-wordmark.svg width=150 height=150 />
+<img src=https://raw.githubusercontent.com/htmw/2023S-bzhang/5107762d8581b03dad43057361399d1ff8aebfaf/devicon-master/devicon-master/icons/mysql/mysql-original-wordmark.svg width=150 height=150 />
 <img src=https://raw.githubusercontent.com/htmw/2023S-bzhang/5107762d8581b03dad43057361399d1ff8aebfaf/devicon-master/devicon-master/icons/python/python-original-wordmark.svg width=150 height=150 />
+<img src=https://www.navicat.com.cn/images/00_navicat_logo_white.svg width=150 height=150 />
+
+## Others
+
+<img src=https://www.sublimetext.com/images/logo.svg width=150 height=150 />
+<img src=https://raw.githubusercontent.com/htmw/2023S-bzhang/5107762d8581b03dad43057361399d1ff8aebfaf/devicon-master/devicon-master/icons/vscode/vscode-original-wordmark.svg width=150 height=150 />
 <img src=https://raw.githubusercontent.com/htmw/2023S-bzhang/5107762d8581b03dad43057361399d1ff8aebfaf/devicon-master/devicon-master/icons/github/github-original-wordmark.svg width=150 height=150 />
 <img src=https://raw.githubusercontent.com/htmw/2023S-bzhang/5107762d8581b03dad43057361399d1ff8aebfaf/devicon-master/devicon-master/icons/googlecloud/googlecloud-original-wordmark.svg width=150 height=150 />
-<img src=https://raw.githubusercontent.com/htmw/2023S-bzhang/5107762d8581b03dad43057361399d1ff8aebfaf/devicon-master/devicon-master/icons/mysql/mysql-original-wordmark.svg width=150 height=150 />
 <img src=https://desktop.github.com/images/desktop-icon.svg width=150 height=150 />
-<img src=https://www.sublimetext.com/images/logo.svg width=150 height=150 />
-<img src=https://www.navicat.com.cn/images/00_navicat_logo_white.svg width=150 height=150 />
 <img src=https://cdn-cashy-static-assets.lucidchart.com/lucid/logos/lucid.svg width=280 height=150 />
 
 
