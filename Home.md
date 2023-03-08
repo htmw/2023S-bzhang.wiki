@@ -13,13 +13,12 @@
 |[Boyi Zhang](https://github.com/zhangboyi115)  (bz21819p@pace.edu) 
 
 # Project Design
-![login page](https://github.com/htmw/2023S-bzhang/blob/ae050e93817397f50b1e25d964a3aa31e640aacf/document/Screencut%20for%20project/First%20page.PNG)
-![signup page](https://github.com/htmw/2023S-bzhang/blob/ae050e93817397f50b1e25d964a3aa31e640aacf/document/Screencut%20for%20project/Sign%20up.PNG)
-![Home page](https://github.com/htmw/2023S-bzhang/blob/ae050e93817397f50b1e25d964a3aa31e640aacf/document/Screencut%20for%20project/Homepage.PNG)
-![Order page](https://github.com/htmw/2023S-bzhang/blob/ae050e93817397f50b1e25d964a3aa31e640aacf/document/Screencut%20for%20project/Order%20page.PNG)
-![profile page](https://github.com/htmw/2023S-bzhang/blob/ae050e93817397f50b1e25d964a3aa31e640aacf/document/Screencut%20for%20project/Me%20page.PNG)
-![Feedback page](https://github.com/htmw/2023S-bzhang/blob/ae050e93817397f50b1e25d964a3aa31e640aacf/document/Screencut%20for%20project/Feedback.PNG)
-
+<img src=https://github.com/htmw/2023S-bzhang/blob/ae050e93817397f50b1e25d964a3aa31e640aacf/document/Screencut%20for%20project/First%20page.PNG  width=250 height=450 />
+<img src=https://github.com/htmw/2023S-bzhang/blob/ae050e93817397f50b1e25d964a3aa31e640aacf/document/Screencut%20for%20project/Sign%20up.PNG  width=250 height=450 />
+<img src=https://github.com/htmw/2023S-bzhang/blob/ae050e93817397f50b1e25d964a3aa31e640aacf/document/Screencut%20for%20project/Homepage.PNG  width=250 height=450 />
+<img src=https://github.com/htmw/2023S-bzhang/blob/ae050e93817397f50b1e25d964a3aa31e640aacf/document/Screencut%20for%20project/Order%20page.PNG  width=250 height=450 />
+<img src=https://github.com/htmw/2023S-bzhang/blob/ae050e93817397f50b1e25d964a3aa31e640aacf/document/Screencut%20for%20project/Me%20page.PNG  width=250 height=450 />
+<img src=https://github.com/htmw/2023S-bzhang/blob/ae050e93817397f50b1e25d964a3aa31e640aacf/document/Screencut%20for%20project/Feedback.PNG  width=250 height=450 />
 ***
 
 # Languages and Tools
