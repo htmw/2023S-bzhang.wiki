@@ -83,8 +83,8 @@
 [View Accecptance Crieria Spreadsheet as Excel Workbook](https://github.com/htmw/2023S-bzhang/blob/9abd1948e09262cfc1704a0d7aca6520cedb93c1/document/Accecptance%20Crieria/Accecptance%20Crieria.xlsx)
 
 ## Application Test Cases
-[View Test Cases Spreadsheet as PDF](https://github.com/htmw/2023S-bzhang/wiki) |
-[View Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/2023S-bzhang/wiki)
+[View Test Cases Spreadsheet](https://github.com/htmw/2023S-bzhang/blob/afdcc7a727f204db4b9478a679695e31be5bc1b4/document/Application%20Test%20Cases/Application%20Test%20Cases.PNG) |
+[View Test Cases Spreadsheet as Excel Workbook](https://github.com/htmw/2023S-bzhang/blob/afdcc7a727f204db4b9478a679695e31be5bc1b4/document/Application%20Test%20Cases/Application%20Test%20Cases.xlsx)
 
 
 
