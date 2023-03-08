@@ -65,7 +65,7 @@
 
 1b)[Deliverable 1 Presentation Slide as PowerPoint](https://github.com/htmw/2023S-bzhang/wiki) | [Deliverable 1 Presentation Slide as PDF](https://github.com/htmw/2023S-bzhang/wiki)
 
-1c)[Watch MVP Demo](https://github.com/htmw/2023S-bzhang/wiki)
+1c)[Watch MVP Demo](https://youtu.be/zfEO-UfZSYw)
 
 ## Sprint 1 Burndown Charts
 [ View Sprint 1 Burndown Chart as PDF](https://github.com/htmw/2023S-bzhang/blob/f831b685b25d1bc1cac86f6e379257b745114845/document/Sprint%20Burndown%20Charts.pdf) |
