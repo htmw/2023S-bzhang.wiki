@@ -8,7 +8,7 @@
 [View Project Description as PDF](https://github.com/htmw/2023S-bzhang/blob/847354c59f54d2e8979e223007525c07a8efb898/document/Project%20Description.pdf)
 **|** [Download Project Description as Word Document](https://github.com/htmw/2023S-bzhang/blob/847354c59f54d2e8979e223007525c07a8efb898/document/Project%20Description.docx)
 # Team Members
-|<img src=https://github.com/htmw/2023S-bzhang/blob/main/a425ab0afd02fa42a6d65564f8bf1df.jpg width=320 height=300 />|
+|<img src=https://github.com/htmw/2023S-bzhang/blob/662b730a1ecb26e1de0b3a57db0152cc5c2d84f2/document/Personalpicture.jpg width=320 height=300 />|
 | :-: |
 |[Boyi Zhang](https://github.com/zhangboyi115)  (bz21819p@pace.edu) 
 
