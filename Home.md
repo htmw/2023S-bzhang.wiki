@@ -29,7 +29,7 @@
 <img src=https://raw.githubusercontent.com/htmw/2023S-bzhang/5107762d8581b03dad43057361399d1ff8aebfaf/devicon-master/devicon-master/icons/mysql/mysql-original-wordmark.svg width=150 height=150 />
 <img src=https://desktop.github.com/images/desktop-icon.svg width=150 height=150 />
 <img src=https://www.sublimetext.com/images/logo.svg width=150 height=150 />
-<img src=https://www.navicat.com/images/00_navicat_logo_white.png width=150 height=150 />
+<img src=https://www.navicat.com.cn/images/00_navicat_logo_white.svg width=150 height=150 />
 <img src=https://cdn-cashy-static-assets.lucidchart.com/lucid/logos/lucid.svg width=150 height=150 />
 
 
