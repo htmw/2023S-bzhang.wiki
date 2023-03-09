@@ -56,7 +56,7 @@
 ### API Documentation(sprint 2)
 [View API Documentation as PDF](https://github.com/htmw/2023S-bzhang/wiki) | [Download API Documentation as Word Document](https://github.com/htmw/2023S-bzhang/wiki)
 ### Cleanhome Technical Paper
-[View Technical Paper as PDF](https://github.com/htmw/2023S-bzhang/blob/aecd0155ece5f522d928232e7789cc328fefc013/document/Technical%20paper/Cleanhome%20Technical%20Paper.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2023S-bzhang/blob/aecd0155ece5f522d928232e7789cc328fefc013/document/Technical%20paper/Cleanhome%20Technical%20Paper.docx)
+[View Technical Paper as PDF](https://github.com/htmw/2023S-bzhang/blob/3e055b00c40d46565408e20e1a759ce89e5cc4e6/document/Technical%20paper/Cleanhome%20Technical%20Paper.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2023S-bzhang/blob/3e055b00c40d46565408e20e1a759ce89e5cc4e6/document/Technical%20paper/Cleanhome%20Technical%20Paper.docx)
 
 # CS691 - Spring 2023 Deliverables
 ## Presentations(Sprint Reviews)
