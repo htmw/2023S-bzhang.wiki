@@ -56,14 +56,14 @@
 ### API Documentation(sprint 2)
 [View API Documentation as PDF](https://github.com/htmw/2023S-bzhang/wiki) | [Download API Documentation as Word Document](https://github.com/htmw/2023S-bzhang/wiki)
 ### Cleanhome Technical Paper
-[View Technical Paper as PDF](https://github.com/htmw/2023S-bzhang/blob/6b81783a795d57294f5a876846a042993bd5743d/document/Technical%20paper/Cleanhome%20Technical%20Paper.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2023S-bzhang/blob/6b81783a795d57294f5a876846a042993bd5743d/document/Technical%20paper/Cleanhome%20Technical%20Paper.docx)
+[View Technical Paper as PDF](https://github.com/htmw/2023S-bzhang/blob/b74f59a62b9a80471778f54aa3e62e3460776417/document/Technical%20paper/Cleanhome%20Technical%20Paper.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2023S-bzhang/blob/b74f59a62b9a80471778f54aa3e62e3460776417/document/Technical%20paper/Cleanhome%20Technical%20Paper.docx)
 
 # CS691 - Spring 2023 Deliverables
 ## Presentations(Sprint Reviews)
 ### Sprint 1
 1a) [Watch deliverable 1 presentation Video](https://youtu.be/cnbwv23QXXA) | [Download Deliverable 1 Presentation Video](https://github.com/htmw/2023S-bzhang/blob/3e055b00c40d46565408e20e1a759ce89e5cc4e6/document/deliverable%201%20presentation.mp4)
 
-1b)[Deliverable 1 Presentation Slide as PowerPoint](https://github.com/htmw/2023S-bzhang/blob/a3f82a64af181722467e1ba696e7ed8dca9cf3dc/document/Deliverable%201%20Presentation/Deliverable%201%20Presentation.pptx) | [Deliverable 1 Presentation Slide as PDF](https://github.com/htmw/2023S-bzhang/blob/a3f82a64af181722467e1ba696e7ed8dca9cf3dc/document/Deliverable%201%20Presentation/Deliverable%201%20Presentation.pdf)
+1b)[Deliverable 1 Presentation Slide as PowerPoint](https://github.com/htmw/2023S-bzhang/blob/b74f59a62b9a80471778f54aa3e62e3460776417/document/Deliverable%201%20Presentation/Deliverable%201%20Presentation.pptx) | [Deliverable 1 Presentation Slide as PDF](https://github.com/htmw/2023S-bzhang/blob/b74f59a62b9a80471778f54aa3e62e3460776417/document/Deliverable%201%20Presentation/Deliverable%201%20Presentation.pdf)
 
 1c)[Watch MVP Demo](https://youtu.be/zfEO-UfZSYw)
 
@@ -76,7 +76,7 @@
 ## Architecture Diagram
 [Conceptual Diagram](https://github.com/htmw/2023S-bzhang/blob/204281ed637d88044937c6208a77fe4281977c25/document/Conceptual%20Diagram.png) |
 [Sequence Diagram](https://github.com/htmw/2023S-bzhang/blob/1de4fca4c74956870287d95af692bfed476e396e/document/Sequence%20diagram.png) |
-[Class Diagram(UML Diagram)](https://github.com/htmw/2023S-bzhang/blob/b9b208a957efffbd43ce3587069fe7cd421f0877/document/UML%20diagram.png) |
+[Class Diagram(UML Diagram)](https://github.com/htmw/2023S-bzhang/blob/b74f59a62b9a80471778f54aa3e62e3460776417/document/Diagram/class%20diagram.png) |
 [Use Case Diagram](https://github.com/htmw/2023S-bzhang/blob/1edce5e0c93e979ed22eef9675945b45c529aff1/document/Use%20case%20diagram.png)
 
 # Additional Project Artifacts
