@@ -61,7 +61,7 @@
 # CS691 - Spring 2023 Deliverables
 ## Presentations(Sprint Reviews)
 ### Sprint 1
-1a) [Watch deliverable 1 presentation Video](https://youtu.be/cnbwv23QXXA) | [Download Deliverable 1 Presentation Video](https://github.com/htmw/2023S-bzhang/wiki)
+1a) [Watch deliverable 1 presentation Video](https://youtu.be/cnbwv23QXXA) | [Download Deliverable 1 Presentation Video](https://github.com/htmw/2023S-bzhang/blob/fadff12184aa5fa306f3468b48e2e4fdf998b0d0/document/deliverable%201%20presentation.mp4)
 
 1b)[Deliverable 1 Presentation Slide as PowerPoint](https://github.com/htmw/2023S-bzhang/blob/a3f82a64af181722467e1ba696e7ed8dca9cf3dc/document/Deliverable%201%20Presentation/Deliverable%201%20Presentation.pptx) | [Deliverable 1 Presentation Slide as PDF](https://github.com/htmw/2023S-bzhang/blob/a3f82a64af181722467e1ba696e7ed8dca9cf3dc/document/Deliverable%201%20Presentation/Deliverable%201%20Presentation.pdf)
 
