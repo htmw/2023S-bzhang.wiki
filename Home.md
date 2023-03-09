@@ -63,7 +63,7 @@
 ### Sprint 1
 1a) [Watch deliverable 1 presentation Video](https://github.com/htmw/2023S-bzhang/wiki) | [Download Deliverable 1 Presentation Video](https://github.com/htmw/2023S-bzhang/wiki)
 
-1b)[Deliverable 1 Presentation Slide as PowerPoint](https://github.com/htmw/2023S-bzhang/wiki) | [Deliverable 1 Presentation Slide as PDF](https://github.com/htmw/2023S-bzhang/wiki)
+1b)[Deliverable 1 Presentation Slide as PowerPoint](https://github.com/htmw/2023S-bzhang/blob/a3f82a64af181722467e1ba696e7ed8dca9cf3dc/document/Deliverable%201%20Presentation/Deliverable%201%20Presentation.pptx) | [Deliverable 1 Presentation Slide as PDF](https://github.com/htmw/2023S-bzhang/blob/a3f82a64af181722467e1ba696e7ed8dca9cf3dc/document/Deliverable%201%20Presentation/Deliverable%201%20Presentation.pdf)
 
 1c)[Watch MVP Demo](https://youtu.be/zfEO-UfZSYw)
 
