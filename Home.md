@@ -51,7 +51,7 @@
 ##  Final MVP Demo
 [Watch MVP Demo Video](https://youtu.be/zfEO-UfZSYw) | [Download MVP Demo Video](https://github.com/htmw/2023S-bzhang/blob/f43368ac71861ec7eaa70b29f402ad4edab6deb7/document/MVP%20Demo.mp4)
 ## Application Manuals
-### Deployment Manual(sprint 2)
+### Installation Manual(sprint 2)
 [View Installation Manual as PDF](https://github.com/htmw/2023S-bzhang/wiki) | [Download Installation Manual as Word Document](https://github.com/htmw/2023S-bzhang/wiki)
 ### API Documentation(sprint 2)
 [View API Documentation as PDF](https://github.com/htmw/2023S-bzhang/wiki) | [Download API Documentation as Word Document](https://github.com/htmw/2023S-bzhang/wiki)
@@ -67,9 +67,21 @@
 
 1c)[Watch MVP Demo](https://youtu.be/zfEO-UfZSYw)
 
-## Sprint 1 Burndown Charts
-[ View Sprint 1 Burndown Chart as PDF](https://github.com/htmw/2023S-bzhang/blob/f831b685b25d1bc1cac86f6e379257b745114845/document/Sprint%20Burndown%20Charts.pdf) |
-[Download Sprint 1 Burndown Chart as PPT](https://github.com/htmw/2023S-bzhang/blob/2cf325039758a03bb662c5494609b9c72e603102/document/Sprint%20Burndown%20Charts.pptx)
+# CS692 - Spring 2023 Deliverables(to do)
+## Presentations(Sprint Reviews)
+### Sprint 2
+2a) [Watch deliverable 2 presentation Video](https://youtu.be/cnbwv23QXXA) | [Download Deliverable 2 Presentation Video](https://github.com/htmw/2023S-bzhang/blob/3e055b00c40d46565408e20e1a759ce89e5cc4e6/document/deliverable%201%20presentation.mp4)
+
+2b)[Deliverable 2 Presentation Slide as PowerPoint](https://github.com/htmw/2023S-bzhang/blob/b74f59a62b9a80471778f54aa3e62e3460776417/document/Deliverable%201%20Presentation/Deliverable%201%20Presentation.pptx) | [Deliverable 2 Presentation Slide as PDF](https://github.com/htmw/2023S-bzhang/blob/b74f59a62b9a80471778f54aa3e62e3460776417/document/Deliverable%201%20Presentation/Deliverable%201%20Presentation.pdf)
+
+2c)[Final Demo](https://youtu.be/zfEO-UfZSYw)
+
+## Sprint Burndown Charts and Completed Tasks
+[Sprint 1 Burndown Chart](https://github.com/htmw/2023S-bzhang/blob/f831b685b25d1bc1cac86f6e379257b745114845/document/Sprint%20Burndown%20Charts.pdf) |
+[Sprint 1 Completed Tasks](https://github.com/htmw/2023S-bzhang/blob/2cf325039758a03bb662c5494609b9c72e603102/document/Sprint%20Burndown%20Charts.pptx)
+
+[Sprint 2 Burndown Chart(to do)](https://github.com/htmw/2023S-bzhang/blob/f831b685b25d1bc1cac86f6e379257b745114845/document/Sprint%20Burndown%20Charts.pdf) |
+[Sprint 2 Completed Tasks(to do)](https://github.com/htmw/2023S-bzhang/blob/2cf325039758a03bb662c5494609b9c72e603102/document/Sprint%20Burndown%20Charts.pptx)
 
 
 
