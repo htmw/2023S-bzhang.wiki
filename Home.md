@@ -48,6 +48,8 @@
 ***
 
 # *Cleanhome* Final Artifacts
+##  Final Demo(to do)
+[Watch Demo Video](https://youtu.be/zfEO-UfZSYw) | [Download Demo Video](https://github.com/htmw/2023S-bzhang/blob/f43368ac71861ec7eaa70b29f402ad4edab6deb7/document/MVP%20Demo.mp4)
 ##  Final MVP Demo
 [Watch MVP Demo Video](https://youtu.be/zfEO-UfZSYw) | [Download MVP Demo Video](https://github.com/htmw/2023S-bzhang/blob/f43368ac71861ec7eaa70b29f402ad4edab6deb7/document/MVP%20Demo.mp4)
 ## Application Manuals
