@@ -53,8 +53,8 @@
 ##  Final MVP Demo
 [Watch MVP Demo Video](https://youtu.be/zfEO-UfZSYw) | [Download MVP Demo Video](https://github.com/htmw/2023S-bzhang/blob/f43368ac71861ec7eaa70b29f402ad4edab6deb7/document/MVP%20Demo.mp4)
 ## Application Manuals
-### Installation Manual(sprint 2)
-[View Installation Manual as PDF](https://github.com/htmw/2023S-bzhang/wiki) | [Download Installation Manual as Word Document](https://github.com/htmw/2023S-bzhang/wiki)
+### Installation Manual
+[View Installation Manual as PDF](https://github.com/htmw/2023S-bzhang/blob/81ae71360270556dd85b4a2d3917acfb8c7920c8/document/CleanHome%20Installation%20Manual/CleanHome%20Installation%20Manual.pdf) | [Download Installation Manual as Word Document](https://github.com/htmw/2023S-bzhang/blob/81ae71360270556dd85b4a2d3917acfb8c7920c8/document/CleanHome%20Installation%20Manual/CleanHome%20Installation%20Manual.docx)
 ### API Documentation(sprint 2)
 [View API Documentation as PDF](https://github.com/htmw/2023S-bzhang/wiki) | [Download API Documentation as Word Document](https://github.com/htmw/2023S-bzhang/wiki)
 ### Cleanhome Technical Paper
