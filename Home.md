@@ -84,7 +84,7 @@
 [Sprint 1 Burndown Chart](https://github.com/htmw/2023S-bzhang/blob/69a423e277d6dfc330abc7c739d4ecc332e459c8/document/Sprint%201%20Burndown%20charts/Sprint%20Burndown%20Charts.pdf) |
 [Sprint 1 Completed Tasks](https://github.com/htmw/2023S-bzhang/blob/67188593e6d52ca090f485a475a219aaaee80257/document/Accecptance%20Crieria/Accecptance%20Crieria.pdf)
 
-[Sprint 2 Burndown Chart(to do)](https://github.com/htmw/2023S-bzhang/blob/f831b685b25d1bc1cac86f6e379257b745114845/document/Sprint%20Burndown%20Charts.pdf) |
+[Sprint 2 Burndown Chart](https://github.com/htmw/2023S-bzhang/blob/6f07b357109361b6045e702c9a8cbbc948e54d81/document/Sprint%202%20Burndown%20Charts/Sprint%202%20Burndown%20Charts.pdf) |
 [Sprint 2 Completed Tasks(to do)](https://github.com/htmw/2023S-bzhang/blob/2cf325039758a03bb662c5494609b9c72e603102/document/Sprint%20Burndown%20Charts.pptx)
 
 
