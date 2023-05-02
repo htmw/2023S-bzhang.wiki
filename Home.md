@@ -55,8 +55,10 @@
 ## Application Manuals
 ### Installation Manual
 [View Installation Manual as PDF](https://github.com/htmw/2023S-bzhang/blob/81ae71360270556dd85b4a2d3917acfb8c7920c8/document/CleanHome%20Installation%20Manual/CleanHome%20Installation%20Manual.pdf) | [Download Installation Manual as Word Document](https://github.com/htmw/2023S-bzhang/blob/81ae71360270556dd85b4a2d3917acfb8c7920c8/document/CleanHome%20Installation%20Manual/CleanHome%20Installation%20Manual.docx)
-### API Documentation(sprint 2)
-[View API Documentation as PDF](https://github.com/htmw/2023S-bzhang/wiki) | [Download API Documentation as Word Document](https://github.com/htmw/2023S-bzhang/wiki)
+
+### API Documentation
+[View API Documentation as PDF](https://github.com/htmw/2023S-bzhang/blob/f3e2ad62d31b69d8f65a5313575ad2434bfbe1db/document/API%20Documentation%20for%20CleanHome/API%20Documentation%20for%20CleanHome.pdf) | [Download API Documentation as Word Document](https://github.com/htmw/2023S-bzhang/blob/f3e2ad62d31b69d8f65a5313575ad2434bfbe1db/document/API%20Documentation%20for%20CleanHome/API%20Documentation%20for%20CleanHome.docx)
+
 ### Cleanhome Technical Paper
 [View Technical Paper as PDF](https://github.com/htmw/2023S-bzhang/blob/b74f59a62b9a80471778f54aa3e62e3460776417/document/Technical%20paper/Cleanhome%20Technical%20Paper.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2023S-bzhang/blob/b74f59a62b9a80471778f54aa3e62e3460776417/document/Technical%20paper/Cleanhome%20Technical%20Paper.docx)
 
