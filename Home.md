@@ -59,6 +59,9 @@
 ### API Documentation
 [View API Documentation as PDF](https://github.com/htmw/2023S-bzhang/blob/f3e2ad62d31b69d8f65a5313575ad2434bfbe1db/document/API%20Documentation%20for%20CleanHome/API%20Documentation%20for%20CleanHome.pdf) | [Download API Documentation as Word Document](https://github.com/htmw/2023S-bzhang/blob/f3e2ad62d31b69d8f65a5313575ad2434bfbe1db/document/API%20Documentation%20for%20CleanHome/API%20Documentation%20for%20CleanHome.docx)
 
+### User Guide
+[View User Guide as PDF](https://github.com/htmw/2023S-bzhang/blob/05fc5fe3f8f5cad2b583d90fe43ba8640e8100e9/document/User%20Guide/User%20Guide.pdf) | [Download User Guide as Word Document](https://github.com/htmw/2023S-bzhang/blob/05fc5fe3f8f5cad2b583d90fe43ba8640e8100e9/document/User%20Guide/User%20Guide.docx)
+
 ### Cleanhome Technical Paper
 [View Technical Paper as PDF](https://github.com/htmw/2023S-bzhang/blob/b74f59a62b9a80471778f54aa3e62e3460776417/document/Technical%20paper/Cleanhome%20Technical%20Paper.pdf) | [Download Technical Paper as Word Document](https://github.com/htmw/2023S-bzhang/blob/b74f59a62b9a80471778f54aa3e62e3460776417/document/Technical%20paper/Cleanhome%20Technical%20Paper.docx)
 
