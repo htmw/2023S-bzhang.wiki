@@ -49,7 +49,7 @@
 
 # *Cleanhome* Final Artifacts
 ##  Final Demo(to do)
-[Watch Demo Video](https://youtu.be/zfEO-UfZSYw) | [Download Demo Video](https://github.com/htmw/2023S-bzhang/blob/f43368ac71861ec7eaa70b29f402ad4edab6deb7/document/MVP%20Demo.mp4)
+[Watch Demo Video](https://youtu.be/9dv85Yx7eYc) | [Download Demo Video](https://github.com/htmw/2023S-bzhang/blob/f43368ac71861ec7eaa70b29f402ad4edab6deb7/document/MVP%20Demo.mp4)
 ##  Final MVP Demo
 [Watch MVP Demo Video](https://youtu.be/zfEO-UfZSYw) | [Download MVP Demo Video](https://github.com/htmw/2023S-bzhang/blob/f43368ac71861ec7eaa70b29f402ad4edab6deb7/document/MVP%20Demo.mp4)
 ## Application Manuals
@@ -81,7 +81,7 @@
 
 2b)[Deliverable 2 Presentation Slide as PowerPoint](https://github.com/htmw/2023S-bzhang/blob/b74f59a62b9a80471778f54aa3e62e3460776417/document/Deliverable%201%20Presentation/Deliverable%201%20Presentation.pptx) | [Deliverable 2 Presentation Slide as PDF](https://github.com/htmw/2023S-bzhang/blob/b74f59a62b9a80471778f54aa3e62e3460776417/document/Deliverable%201%20Presentation/Deliverable%201%20Presentation.pdf)
 
-2c)[Final Demo](https://youtu.be/zfEO-UfZSYw)
+2c)[Final Demo](https://youtu.be/9dv85Yx7eYc)
 
 ## Sprint Burndown Charts and Completed Tasks
 [Sprint 1 Burndown Chart](https://github.com/htmw/2023S-bzhang/blob/69a423e277d6dfc330abc7c739d4ecc332e459c8/document/Sprint%201%20Burndown%20charts/Sprint%20Burndown%20Charts.pdf) |
