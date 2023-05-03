@@ -77,7 +77,7 @@
 # CS692 - Spring 2023 Deliverables(to do)
 ## Presentations(Sprint Reviews)
 ### Sprint 2
-2a) [Watch deliverable 2 presentation Video](https://youtu.be/cnbwv23QXXA) | [Download Deliverable 2 Presentation Video](https://github.com/htmw/2023S-bzhang/blob/3e055b00c40d46565408e20e1a759ce89e5cc4e6/document/deliverable%201%20presentation.mp4)
+2a) [Watch deliverable 2 presentation Video](https://youtu.be/cYBIcBoqc7A) | [Download Deliverable 2 Presentation Video](https://github.com/htmw/2023S-bzhang/blob/3e055b00c40d46565408e20e1a759ce89e5cc4e6/document/deliverable%201%20presentation.mp4)
 
 2b)[Deliverable 2 Presentation Slide as PowerPoint](https://github.com/htmw/2023S-bzhang/blob/b74f59a62b9a80471778f54aa3e62e3460776417/document/Deliverable%201%20Presentation/Deliverable%201%20Presentation.pptx) | [Deliverable 2 Presentation Slide as PDF](https://github.com/htmw/2023S-bzhang/blob/b74f59a62b9a80471778f54aa3e62e3460776417/document/Deliverable%201%20Presentation/Deliverable%201%20Presentation.pdf)
 
