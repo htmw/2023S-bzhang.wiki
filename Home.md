@@ -48,8 +48,8 @@
 ***
 
 # *Cleanhome* Final Artifacts
-##  Final Demo(to do)
-[Watch Demo Video](https://youtu.be/9dv85Yx7eYc) | [Download Demo Video](https://github.com/htmw/2023S-bzhang/blob/f43368ac71861ec7eaa70b29f402ad4edab6deb7/document/MVP%20Demo.mp4)
+##  Final Demo
+[Watch Demo Video](https://youtu.be/9dv85Yx7eYc) | [Download Demo Video](https://github.com/htmw/2023S-bzhang/blob/f3b0dc79948817a3d780fdd87653a718553d218f/document/Final%20Demo.mp4)
 ##  Final MVP Demo
 [Watch MVP Demo Video](https://youtu.be/zfEO-UfZSYw) | [Download MVP Demo Video](https://github.com/htmw/2023S-bzhang/blob/f43368ac71861ec7eaa70b29f402ad4edab6deb7/document/MVP%20Demo.mp4)
 ## Application Manuals
@@ -74,10 +74,10 @@
 
 1c)[Watch MVP Demo](https://youtu.be/zfEO-UfZSYw)
 
-# CS692 - Spring 2023 Deliverables(to do)
+# CS692 - Spring 2023 Deliverables
 ## Presentations(Sprint Reviews)
 ### Sprint 2
-2a) [Watch deliverable 2 presentation Video](https://youtu.be/cYBIcBoqc7A) | [Download Deliverable 2 Presentation Video](https://github.com/htmw/2023S-bzhang/blob/3e055b00c40d46565408e20e1a759ce89e5cc4e6/document/deliverable%201%20presentation.mp4)
+2a) [Watch deliverable 2 presentation Video](https://youtu.be/cYBIcBoqc7A) | [Download Deliverable 2 Presentation Video](https://github.com/htmw/2023S-bzhang/blob/f3b0dc79948817a3d780fdd87653a718553d218f/document/fianl%20pre.mp4)
 
 2b)[Deliverable 2 Presentation Slide as PowerPoint](https://github.com/htmw/2023S-bzhang/blob/b74f59a62b9a80471778f54aa3e62e3460776417/document/Deliverable%201%20Presentation/Deliverable%201%20Presentation.pptx) | [Deliverable 2 Presentation Slide as PDF](https://github.com/htmw/2023S-bzhang/blob/b74f59a62b9a80471778f54aa3e62e3460776417/document/Deliverable%201%20Presentation/Deliverable%201%20Presentation.pdf)
 
