@@ -79,7 +79,7 @@
 ### Sprint 2
 2a) [Watch deliverable 2 presentation Video](https://youtu.be/cYBIcBoqc7A) | [Download Deliverable 2 Presentation Video](https://github.com/htmw/2023S-bzhang/blob/f3b0dc79948817a3d780fdd87653a718553d218f/document/fianl%20pre.mp4)
 
-2b)[Deliverable 2 Presentation Slide as PowerPoint](https://github.com/htmw/2023S-bzhang/blob/b74f59a62b9a80471778f54aa3e62e3460776417/document/Deliverable%201%20Presentation/Deliverable%201%20Presentation.pptx) | [Deliverable 2 Presentation Slide as PDF](https://github.com/htmw/2023S-bzhang/blob/b74f59a62b9a80471778f54aa3e62e3460776417/document/Deliverable%201%20Presentation/Deliverable%201%20Presentation.pdf)
+2b)[Deliverable 2 Presentation Slide as PowerPoint](https://github.com/htmw/2023S-bzhang/blob/a61be958e910af5c3e856f70d87b592d37ed08a2/document/Deliverable%202%20Presentation/Deliverable%202%20Presentation.pptx) | [Deliverable 2 Presentation Slide as PDF](https://github.com/htmw/2023S-bzhang/blob/a61be958e910af5c3e856f70d87b592d37ed08a2/document/Deliverable%202%20Presentation/Deliverable%202%20Presentation.pdf)
 
 2c)[Final Demo](https://youtu.be/9dv85Yx7eYc)
 
